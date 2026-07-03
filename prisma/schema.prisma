@@ -24,3 +24,9 @@ model Escolha {
 
   createdAt DateTime @default(now())
 }
+
+model Jogador {
+  id     String @id @default(uuid())
+  nome   String
+  pontos Int    @default(0)
+}
